@@ -1,6 +1,6 @@
 # NutriPlate AR | Augmented reality meal-building game
 
-We developed NutriPlate AR to make learning about Filipino food groups more interactive. Players scan a printed Game Mat with an Android device, place 3D food models on the AR plate and solve three missions using food-group knowledge.
+NutriPlate AR is an educational augmented reality game designed to make learning about Filipino food groups more interactive. Players scan a printed Game Mat with an Android device, place 3D food models on the AR plate and solve three missions using food-group knowledge.
 
 **Tools** · Unity 6000.5.9f1 · C# · Vuforia Engine 11.4.4 · Android · GLB 3D models
 
@@ -24,7 +24,7 @@ The printed mat is the image target used by the original Android build.
 
 ## Project source
 
-This repository contains the team's C# game scripts, selected editor utilities, Unity project settings and package version information. It is a source showcase, not a complete build-ready Unity project.
+This repository contains the C# game scripts, selected editor utilities, Unity project settings and package version information. It is a source showcase, not a complete build-ready Unity project.
 
 Generated Unity folders, third-party raw models, sample assets, the Vuforia SDK archive and license configuration are excluded. The original project used the locally supplied Vuforia 11.4.4 package; rebuilding requires the corresponding SDK, an appropriate license, the original scene and assets or properly licensed replacements.
 
