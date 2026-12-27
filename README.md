@@ -30,16 +30,14 @@ Generated Unity folders, third-party raw models, sample assets, the Vuforia SDK 
 
 [Third-party model credits](ASSET_CREDITS.md)
 
-## Project preview
+## Inside the app
 
-<a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-1.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-1.webp" width="31%" alt="Main menu"></a>
-<a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-2.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-2.webp" width="31%" alt="Meal Planner — inventory"></a>
-<a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-3.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-3.webp" width="31%" alt="Meal Planner — food-group classification"></a>
-
-<a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-4.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-4.webp" width="31%" alt="Meal Detective"></a>
-<a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-5.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-5.webp" width="31%" alt="Filipino Recipe Builder"></a>
-<a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-6.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-6.webp" width="31%" alt="Mission results"></a>
-
-[Main menu](screenshots/nutriplate-ar-1.webp) · [Meal Planner — inventory](screenshots/nutriplate-ar-2.webp) · [Meal Planner — food-group classification](screenshots/nutriplate-ar-3.webp) · [Meal Detective](screenshots/nutriplate-ar-4.webp) · [Filipino Recipe Builder](screenshots/nutriplate-ar-5.webp) · [Mission results](screenshots/nutriplate-ar-6.webp)
+| Main menu | Meal Planner – inventory |
+| :---: | :---: |
+| <a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-1.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-1.webp" alt="Main menu" width="420"></a> | <a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-2.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-2.webp" alt="Meal Planner – inventory" width="420"></a> |
+| **Meal Planner – food groups** | **Meal Detective** |
+| <a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-3.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-3.webp" alt="Meal Planner – food groups" width="420"></a> | <a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-4.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-4.webp" alt="Meal Detective" width="420"></a> |
+| **Filipino Recipe Builder** | **Mission results** |
+| <a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-5.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-5.webp" alt="Filipino Recipe Builder" width="420"></a> | <a href="https://bongalosjeru.github.io/screenshots/nutriplate-ar-6.webp"><img src="https://bongalosjeru.github.io/screenshots/nutriplate-ar-6.webp" alt="Mission results" width="420"></a> |
 
 [Jeru Bongalos’s portfolio](https://bongalosjeru.github.io/)
